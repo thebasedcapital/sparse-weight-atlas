@@ -1,10 +1,19 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tbc-banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tbc-banner-light.svg">
+  <img alt="sparse-weight-atlas — Executable Python rules for all 393,216 nonzero MLP weights" src="assets/tbc-banner-light.svg" width="100%">
+</picture>
+
+<br>
+
 # sparse-weight-atlas
 
 **Every nonzero MLP weight of OpenAI's weight-sparse transformer, explained by an executable Python rule — with
 no LLM in the loop.**
 
 **Browse every weight:** [tbcresearch.org/atlas](https://tbcresearch.org/atlas/) ·
-**Write-up:** [tbcresearch.org/research/sparse-weight-atlas](https://tbcresearch.org/research/sparse-weight-atlas/)
+**Write-up:** [tbcresearch.org/research/sparse-weight-atlas](https://tbcresearch.org/research/sparse-weight-atlas/) ·
+**WSP Compiler Adapter:** [`engine/swa/wsp_adapter.py`](engine/swa/wsp_adapter.py)
 
 This project is inspired by, and reproduces the metric of,
 **[Individual Parameters in Weight-Sparse Transformers Appear Interpretable](https://arxiv.org/abs/2607.02964)**
